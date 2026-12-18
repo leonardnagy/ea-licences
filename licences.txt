@@ -2,8 +2,6 @@
 # KEY is a signed fingerprint of the account: the account number itself is not stored here.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-LABTEST 216994f13a01a6702cad unlimited
-LABTEST c71f8d4d394cda120851 2026-12-01
 RS 04c580b2a0219ef66860 unlimited
 RS 0549f75260ee57977df0 unlimited
 RS 066b9e02f26551d507d3 unlimited
@@ -20,4 +18,4 @@ RS c156d3b2bd603933776f unlimited
 RS dab7ef80da275b165b76 unlimited
 RS f72ae8a2a42968539600 unlimited
 RS fe404866eb7ed18a4d11 unlimited
-# end: 18 line(s)
+# end: 16 line(s)
