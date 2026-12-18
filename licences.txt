@@ -1,0 +1,4 @@
+# Licence list for Leonard's robots. One line per licence: PRODUCT KEY EXPIRY
+# KEY is a signed fingerprint of the account: the account number itself is not stored here.
+# EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
+# Change it only with rs_licence.py: a line typed by hand is not valid.
