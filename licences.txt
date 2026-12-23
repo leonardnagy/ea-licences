@@ -1,5 +1,6 @@
-# Licence list for Leonard's robots. One line per licence: PRODUCT KEY EXPIRY
+# Licence list for Leonard's robots. One line per licence: PRODUCT KEY TYPE EXPIRY
 # KEY is a signed fingerprint of the account: the account number itself is not stored here.
+# TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
 RS 04c580b2a0219ef66860 unlimited
@@ -14,8 +15,7 @@ RS 7a2850002806054a4b16 unlimited
 RS 87a2a5b832e81b9e4e94 unlimited
 RS ac87f58fb3807e97ef6f unlimited
 RS ae84631080f80693e400 unlimited
-RS c156d3b2bd603933776f unlimited
 RS dab7ef80da275b165b76 unlimited
 RS f72ae8a2a42968539600 unlimited
 RS fe404866eb7ed18a4d11 unlimited
-# end: 16 line(s)
+# end: 15 line(s)
