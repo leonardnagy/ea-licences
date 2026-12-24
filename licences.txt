@@ -3,20 +3,36 @@
 # TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-RS 04c580b2a0219ef66860 unlimited
-RS 0549f75260ee57977df0 unlimited
-RS 066b9e02f26551d507d3 unlimited
-RS 20ee05a4176aede3a6dd unlimited
-RS 43b8b0ae23b04330ff89 unlimited
-RS 4d08e2e3394e1a24ac07 unlimited
-RS 59182f78a379bca31e84 unlimited
-RS 6d5081e1a0ecf10996c5 unlimited
-RS 7a2850002806054a4b16 unlimited
-RS 87a2a5b832e81b9e4e94 unlimited
-RS ac87f58fb3807e97ef6f unlimited
-RS ae84631080f80693e400 unlimited
-RS dab7ef80da275b165b76 unlimited
+# licences: 16
+RS 00da9efffcf17ce349b2 live unlimited
+RS 09a3125618b7ebe25339 live unlimited
+RS 1e17043cd21d254cc300 demo unlimited
+RS 1ec5e9d39390d9ca7e68 live unlimited
+RS 202096d416b7deca2f75 live unlimited
+RS 25d331bd31b3eccdc442 live unlimited
+RS 2b82afe8ea53d4c5fa81 demo unlimited
+RS 2dd05af777545809d41e live unlimited
+RS 40d9038d614c6d0db494 demo unlimited
+RS 42ff9ed6869b75108b3e live unlimited
+RS 45f48e46e16ca1920d45 live unlimited
+RS 49cbdba061caff461d5a demo unlimited
+RS 4cacae165f2fe480c8f4 live unlimited
+RS 54cc571e5fec8e59e17e live unlimited
+RS 60d989893031e4471841 live unlimited
+RS 66660d1e50221a143c04 live unlimited
+RS 6b4fc61ab2dd07886e43 demo unlimited
+RS 6b7b1166d7e720a03aa2 demo unlimited
+RS 7088775276d73eca61b1 live unlimited
+RS 85ac32a528d5b7503f1f demo unlimited
+RS 8756767725d7dd503ab3 demo unlimited
+RS a092209a196799ae3477 demo unlimited
+RS b1650da89c1164c705b0 demo unlimited
+RS b4fb7590890b85dc2e1f demo unlimited
+RS b68a71cd586b7ee8bf3a demo unlimited
+RS b712d0da17e4c01fb058 demo unlimited
+RS d09600900ff386045be3 demo unlimited
 RS e511bb6e8e00a648b693 live unlimited
-RS f72ae8a2a42968539600 unlimited
-RS fe404866eb7ed18a4d11 unlimited
-# end: 16 line(s)
+RS ed557aae6a470034d03d demo unlimited
+RS f34d0057ee33c85b3b3a live unlimited
+RS ff18bef1c3ad3810207d live unlimited
+# end: 31 line(s)
