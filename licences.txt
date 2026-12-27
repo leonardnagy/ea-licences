@@ -3,7 +3,7 @@
 # TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-# licences: 64
+# licences: 50
 BM 4ab3376d4a4985b96a7f demo unlimited
 BM 8ec87dcd59dcde7da285 demo unlimited
 BM 936e81705d5d7b551eb5 demo unlimited
@@ -37,40 +37,13 @@ QW 752dc173e678e4c88f7a demo unlimited
 QW 854c9067998bd0788896 demo unlimited
 QW eb97f9a86c678c9214fe demo unlimited
 QW ff5c7022ae672e4f9e99 demo unlimited
-RS 00da9efffcf17ce349b2 live unlimited
 RS 08156765ab13ffacab1f demo unlimited
 RS 09a3125618b7ebe25339 live unlimited
-RS 1e17043cd21d254cc300 demo unlimited
-RS 1ec5e9d39390d9ca7e68 live unlimited
 RS 202096d416b7deca2f75 live unlimited
-RS 25d331bd31b3eccdc442 live unlimited
-RS 2b82afe8ea53d4c5fa81 demo unlimited
-RS 2dd05af777545809d41e live unlimited
 RS 365ef221ecbbbc887413 demo unlimited
-RS 40d9038d614c6d0db494 demo unlimited
-RS 42ff9ed6869b75108b3e live unlimited
-RS 45f48e46e16ca1920d45 live unlimited
-RS 49cbdba061caff461d5a demo unlimited
-RS 4cacae165f2fe480c8f4 live unlimited
-RS 54cc571e5fec8e59e17e live unlimited
-RS 60d989893031e4471841 live unlimited
-RS 66660d1e50221a143c04 live unlimited
-RS 6b4fc61ab2dd07886e43 demo unlimited
 RS 6b7b1166d7e720a03aa2 demo unlimited
-RS 7088775276d73eca61b1 live unlimited
-RS 85ac32a528d5b7503f1f demo unlimited
-RS 8756767725d7dd503ab3 demo unlimited
 RS a092209a196799ae3477 demo unlimited
-RS b1650da89c1164c705b0 demo unlimited
-RS b4fb7590890b85dc2e1f demo unlimited
-RS b68a71cd586b7ee8bf3a demo unlimited
-RS b712d0da17e4c01fb058 demo unlimited
 RS ba603366bbd1cada6032 demo unlimited
-RS d09600900ff386045be3 demo unlimited
-RS e511bb6e8e00a648b693 live unlimited
-RS ed557aae6a470034d03d demo unlimited
-RS f34d0057ee33c85b3b3a live unlimited
-RS ff18bef1c3ad3810207d live unlimited
 TX 020153795b57fab7b82d demo unlimited
 TX 2430fcc226d6e9534300 demo unlimited
 TX 8a36028864734e276d0b demo unlimited
@@ -84,4 +57,4 @@ WW a04bfca6d84d345abd57 demo 2027-02-28
 WW aaeca052163a409a0272 demo unlimited
 WW af644b482b9d8e10df21 demo 2027-02-28
 WW ce6617aebac4dfb3a78d demo 2027-02-28
-# end: 80 line(s)
+# end: 53 line(s)
