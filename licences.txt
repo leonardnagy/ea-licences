@@ -3,30 +3,39 @@
 # TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-# licences: 51
+# licences: 64
 BM 4ab3376d4a4985b96a7f demo unlimited
 BM 8ec87dcd59dcde7da285 demo unlimited
 BM 936e81705d5d7b551eb5 demo unlimited
+BM bbfeb6a1988069e97bf2 demo unlimited
+GA 240251e7feb5b0853e8f demo unlimited
 GA a6f9fc8fdf666e15205f demo unlimited
 GA d4b4e04e6f3381fd742c demo unlimited
 GH 23dc5487231abfdba50f demo unlimited
 GH 6d1af70ee2a1ab00fe74 demo unlimited
+GH a7564f65b900e23ed610 demo unlimited
 GH c5a41ea121205b762564 demo unlimited
 GH f68cec952105168f059a live unlimited
+GP 0aaef788095c1ab4edf7 demo unlimited
 GP 1bb6e8c3db5da226f6c1 demo unlimited
 GP 554d026eba6eef9fac0e demo unlimited
 GS 76b4c7bb0566c3f0d789 demo unlimited
 GS b0991984c11ccefbbd94 demo unlimited
+GS f14cd319a83ff8415db4 demo unlimited
+GX 0b05324466afb7edeb86 demo unlimited
 GX 3ab53055e83b0124705f demo unlimited
 GX 77c7ba082eb9ca22bce4 demo unlimited
 GX ff0a13a5c3bb73ba5ece demo unlimited
 MA 1c33070643c634bd95c5 demo unlimited
 MA 579ae94137acd1d27a91 demo unlimited
 MA 8b92bce5c9edddb2e215 demo unlimited
+MA fcc9c3af0555f74b05c1 demo unlimited
 QK 233b47c9ae30092d566b demo unlimited
 QK 3bf3eae64231d09b3482 demo unlimited
+QK 638559aec97bda64eefa demo unlimited
 QW 752dc173e678e4c88f7a demo unlimited
 QW 854c9067998bd0788896 demo unlimited
+QW eb97f9a86c678c9214fe demo unlimited
 QW ff5c7022ae672e4f9e99 demo unlimited
 RS 00da9efffcf17ce349b2 live unlimited
 RS 08156765ab13ffacab1f demo unlimited
@@ -37,6 +46,7 @@ RS 202096d416b7deca2f75 live unlimited
 RS 25d331bd31b3eccdc442 live unlimited
 RS 2b82afe8ea53d4c5fa81 demo unlimited
 RS 2dd05af777545809d41e live unlimited
+RS 365ef221ecbbbc887413 demo unlimited
 RS 40d9038d614c6d0db494 demo unlimited
 RS 42ff9ed6869b75108b3e live unlimited
 RS 45f48e46e16ca1920d45 live unlimited
@@ -64,11 +74,14 @@ RS ff18bef1c3ad3810207d live unlimited
 TX 020153795b57fab7b82d demo unlimited
 TX 2430fcc226d6e9534300 demo unlimited
 TX 8a36028864734e276d0b demo unlimited
+TX c5956e0291a96cc25d37 demo unlimited
 US 3a958f2facbccd64520e demo unlimited
 US 8db46ea899261e840319 demo unlimited
+US 921532fbaf269bfae2be demo unlimited
 WW 2eb3297f0d5da29814bb demo 2027-02-28
 WW 90e715fa49ee5b4f8ce0 demo 2027-02-28
 WW a04bfca6d84d345abd57 demo 2027-02-28
+WW aaeca052163a409a0272 demo unlimited
 WW af644b482b9d8e10df21 demo 2027-02-28
 WW ce6617aebac4dfb3a78d demo 2027-02-28
-# end: 67 line(s)
+# end: 80 line(s)
