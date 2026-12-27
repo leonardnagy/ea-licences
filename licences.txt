@@ -3,7 +3,7 @@
 # TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-# licences: 50
+# licences: 51
 BM 4ab3376d4a4985b96a7f demo unlimited
 BM 8ec87dcd59dcde7da285 demo unlimited
 BM 936e81705d5d7b551eb5 demo unlimited
@@ -51,10 +51,11 @@ TX c5956e0291a96cc25d37 demo unlimited
 US 3a958f2facbccd64520e demo unlimited
 US 8db46ea899261e840319 demo unlimited
 US 921532fbaf269bfae2be demo unlimited
+WW 24ca8e2592e6d2494eba demo 2027-02-28
 WW 2eb3297f0d5da29814bb demo 2027-02-28
 WW 90e715fa49ee5b4f8ce0 demo 2027-02-28
 WW a04bfca6d84d345abd57 demo 2027-02-28
 WW aaeca052163a409a0272 demo unlimited
 WW af644b482b9d8e10df21 demo 2027-02-28
 WW ce6617aebac4dfb3a78d demo 2027-02-28
-# end: 53 line(s)
+# end: 54 line(s)
