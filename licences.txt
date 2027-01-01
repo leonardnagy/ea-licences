@@ -3,12 +3,13 @@
 # TYPE is live or demo: the robot compares it with the real account.
 # EXPIRY is the last valid day (broker server date, YYYY-MM-DD) or unlimited.
 # Change it only with rs_licence.py: a line typed by hand is not valid.
-# licences: 196
+# licences: 210
 BM 1f3f5e751b4c0c1ba528 demo unlimited
 BM 2101933e567f7d0520bd demo unlimited
 BM 3002b4443bb36e45a6e5 demo unlimited
 BM 3b0a3870578c2aec6ebf demo unlimited
 BM 4ab3376d4a4985b96a7f demo unlimited
+BM 54a8003b87e1824c01a6 demo unlimited
 BM 61bc6803f37ea029e844 demo unlimited
 BM 6c61000c07333e540134 demo unlimited
 BM 816f27d7b050c60ab373 demo unlimited
@@ -29,6 +30,7 @@ GA a2adcd859c06fb9bd624 demo unlimited
 GA a473dccec9e99767ae39 demo unlimited
 GA a6f9fc8fdf666e15205f demo unlimited
 GA d4b4e04e6f3381fd742c demo unlimited
+GA ef4dc909162232ad13a6 demo unlimited
 GA f34bf797de1846999133 demo unlimited
 GA f367f40d020a33c2456e demo unlimited
 GA fe6166bc4746a9e32d8a demo unlimited
@@ -45,6 +47,7 @@ GH a7564f65b900e23ed610 demo unlimited
 GH b93b701fb1757f7443c8 demo unlimited
 GH c5a41ea121205b762564 demo unlimited
 GH d1584120e0670bee6639 demo unlimited
+GH dce573fea9b939913d15 demo unlimited
 GH f68cec952105168f059a live unlimited
 GH f83f01a225a8ac9fa2cb demo unlimited
 GP 0aaef788095c1ab4edf7 demo unlimited
@@ -56,6 +59,7 @@ GP 25a6cd37bf13b75373b3 demo unlimited
 GP 292f763b17022c4ef090 demo unlimited
 GP 554d026eba6eef9fac0e demo unlimited
 GP 672b201fc8e8ae6e5cdb demo unlimited
+GP 780b196930560807f03b demo unlimited
 GP 7ba5b7173c373cf3f16a demo unlimited
 GP 8da6f44d602a3b4c3b68 demo unlimited
 GP bc4320d3d9c513b86449 demo unlimited
@@ -74,7 +78,9 @@ GS b04a6d93b9bbf1a4f39f demo unlimited
 GS b0991984c11ccefbbd94 demo unlimited
 GS ca66d49d19a64e06e40a demo unlimited
 GS cd4f52296e08284bfec5 demo unlimited
+GS d90b07f6927503ae3dfd demo unlimited
 GS f14cd319a83ff8415db4 demo unlimited
+GX 0a1864a9da4a7fa57475 demo unlimited
 GX 0b05324466afb7edeb86 demo unlimited
 GX 17cfd41a5618ccab232a demo unlimited
 GX 2215677a579ef0bd8c3b demo unlimited
@@ -101,6 +107,7 @@ MA 7639fdcfd31ec6f1e1ec demo unlimited
 MA 8b92bce5c9edddb2e215 demo unlimited
 MA 9cbb4e91af9c43ccd9f5 demo unlimited
 MA d95473ccfb05988e1665 demo unlimited
+MA dd8ffe15b7e0d9406e35 demo unlimited
 MA f913eae3d3d1381445f5 demo unlimited
 MA fcc9c3af0555f74b05c1 demo unlimited
 QK 1be5fa2e46d3f1fd5520 demo unlimited
@@ -112,6 +119,7 @@ QK 3bf3eae64231d09b3482 demo unlimited
 QK 519e80d6545b3e8396dc demo unlimited
 QK 638559aec97bda64eefa demo unlimited
 QK 6a452a6571c2e38d59cf demo unlimited
+QK 6e820a9db8d56f7f4081 demo unlimited
 QK 79cfa1b0d48a7c14546f demo unlimited
 QK bb01867f6f889f23c437 demo unlimited
 QK d7d01a09d36faa7bd5bb demo unlimited
@@ -125,6 +133,7 @@ QW 7b7b8671b84afa5b247d demo unlimited
 QW 854c9067998bd0788896 demo unlimited
 QW a8a175e735a21a229852 demo unlimited
 QW b8fce5dc3314e494bb29 demo unlimited
+QW c08698b45745ac15423d demo unlimited
 QW d2f1b885012e441a132f demo unlimited
 QW d9131fbbb6fd1ac540c0 demo unlimited
 QW eb97f9a86c678c9214fe demo unlimited
@@ -145,6 +154,7 @@ RS a00bc228cae36245e83d demo unlimited
 RS a092209a196799ae3477 demo unlimited
 RS a7c616210ac38fffd25a demo unlimited
 RS ba603366bbd1cada6032 demo unlimited
+RS e5649c1acc7a1af3c3a3 demo unlimited
 RS e99e3bec951443293c16 demo unlimited
 RS ebc398507c22c193cf4f demo unlimited
 TT 31184c3fc716f1752acd demo unlimited
@@ -155,6 +165,7 @@ TT 516e39da78fb51829e01 demo unlimited
 TT 55bcca213caadd9f7129 demo unlimited
 TT 61c377ba5264c309fef9 demo unlimited
 TT 8b3e4df496e1d0f3c64d demo unlimited
+TT 9a6b6c66cb79ec435838 demo unlimited
 TT b353e5a7ea353108226b demo unlimited
 TT d5780a2d7e4edc50bce2 demo unlimited
 TT de6ac1ded95529f76759 demo unlimited
@@ -169,6 +180,7 @@ TX 5edddb6e834b8074278f demo unlimited
 TX 7d96eff8f89cc00e91da demo unlimited
 TX 8a36028864734e276d0b demo unlimited
 TX af46511c6af41e0c8d65 demo unlimited
+TX b2bc230fac14a82226c6 demo unlimited
 TX b583832c8bbb647a84bf demo unlimited
 TX c17e6155f13c84a59c99 demo unlimited
 TX c236755c10d2a225190a demo unlimited
@@ -189,6 +201,7 @@ US 921532fbaf269bfae2be demo unlimited
 US e9ab24fdbc78f617978f demo unlimited
 US ef5c9e681f22d0c4cf2f demo unlimited
 US f329a9b51b5cd6156621 demo unlimited
+US fe6a17d830bda67f4713 demo unlimited
 WW 010a3d0f860297c3b576 demo unlimited
 WW 0657ffc919ba0903ae4a demo unlimited
 WW 0997e0bc70cd3abcb9ad demo unlimited
@@ -201,6 +214,7 @@ WW 9dd16909e3253021c095 demo unlimited
 WW a42d4811fad52bd2954d demo unlimited
 WW aaeca052163a409a0272 demo unlimited
 WW bcbc09e251aff1b38505 demo unlimited
+WW ef8118209d0004c48f96 demo unlimited
 WW fca20a12cf09eb978479 demo unlimited
 WW ff8fbaf884b3ec83685d demo unlimited
-# end: 199 line(s)
+# end: 213 line(s)
